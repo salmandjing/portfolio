@@ -4,7 +4,7 @@
     "occupation": "Forward Deployed Engineer at Genesys",
     "description": "Taking agentic AI from prototype to production in Fortune 500 contact centers.",
     "image": "profilepic.jpg",
-    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a competitive takeout of an incumbent AI vendor. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.",
+    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a competitive takeout of an incumbent AI vendor. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut work from days to hours.",
     "email": "salmandjing@gmail.com",
     "phone": "402-601-7195",
     "address": {
@@ -56,13 +56,12 @@
         "title": "Solutions Architect II - Energy",
         "years": "Jul 2021 - Mar 2026",
         "bullets": [
-          "Reduced outage triage time by 60% through deployment of an AI-driven multi-agent system for NextEra Energy, used by 100+ field crews across Florida.",
-          "Architected modernization of 6M-customer contact center using Bedrock, Lex, and Connect; designed LLM workflow targeting up to 95% containment and ~2M fewer human-agent calls annually.",
-          "Operationalized computer vision driven defect detection across 1,000+ wind turbines, reducing manual inspection workload by 40%.",
-          "Led implementation of multi-region renewable analytics platform supporting 3x 2025 fleet growth and 7x projected by 2026.",
-          "Delivered Pinpoint/Lambda automation processing 1M+ annual calls at 99.95% availability, replacing legacy systems.",
-          "Drove AWS AgentCore roadmap priorities through structured customer feedback and production edge-case documentation.",
-          "Mentored junior SAs on multi-agent architecture, RAG patterns, and Bedrock best practices."
+          "Cut outage triage time by 60% for NextEra Energy with a multi-agent AI system used by 100+ field crews across Florida.",
+          "Architected the modernization of a 6M-customer contact center on Bedrock, Lex, and Connect, with an LLM workflow targeting up to 95% containment and ~2M fewer human-agent calls a year.",
+          "Put computer vision defect detection into production across 1,000+ wind turbines, cutting manual inspection work by 40%.",
+          "Led the build of a multi-region analytics platform that supported 3× growth in the renewable fleet.",
+          "Replaced legacy call systems with Pinpoint/Lambda automation handling 1M+ calls a year at 99.95% availability.",
+          "Shaped AWS AgentCore roadmap priorities with feedback from production deployments, and mentored junior SAs on multi-agent and RAG architecture."
         ]
       },
       {
@@ -70,9 +69,8 @@
         "title": "High Performance Computing Engineer",
         "years": "Jan 2019 - Jul 2021",
         "bullets": [
-          "Operated a 500+ node HPC cluster supporting computational physics and distributed systems workloads; improved throughput by 30%.",
-          "Automated provisioning and patching across Linux nodes using Python and Bash, reducing maintenance workload.",
-          "Optimized distributed simulation pipelines and parallel scheduling for research teams."
+          "Operated a 500+ node HPC cluster for computational physics and distributed systems research and improved throughput by 30%.",
+          "Automated provisioning and patching across Linux nodes with Python and Bash, and tuned simulation pipelines and job scheduling for research teams."
         ]
       }
     ],
@@ -95,7 +93,7 @@
       },
       {
         "name": "Programming & Tooling",
-        "description": "Python, TypeScript, JavaScript, SQL, Bash, Claude Code, FastMCP, Terraform, CDK, CI/CD"
+        "description": "Python, TypeScript, JavaScript, SQL, Bash, Claude Code, Terraform, CDK, CI/CD"
       }
     ],
     "certifications": [
