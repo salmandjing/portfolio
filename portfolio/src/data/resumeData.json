@@ -4,7 +4,7 @@
     "occupation": "Forward Deployed Engineer at Genesys",
     "description": "Taking agentic AI from prototype to production in Fortune 500 contact centers.",
     "image": "profilepic.jpg",
-    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a $1.3M ACV competitive win, and built the harness that runs the team's path from opportunity to production as software. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.",
+    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a $1.3M ACV competitive win. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.",
     "email": "salmandjing@gmail.com",
     "phone": "402-601-7195",
     "address": {
@@ -44,7 +44,6 @@
         "years": "Mar 2026 - Present",
         "bullets": [
           "Own agentic AI deployments from problem definition through production for US Strategic accounts (15K to 40K contact center agents each), in a ~60-person forward deployed engineering org reporting to the CEO.",
-          "Built FDE-Harness, which runs the team's deployment playbook as software (a 67-tool MCP server, 14 agent skills, and a gated engine). Adopted by 7+ engineers; a customer developer using a shared build estimated that 1 to 2 weeks of work took about an hour.",
           "Co-led a competitive takeout at a national online university ($1.3M ACV within a $23M contract): architected a RAG-grounded virtual agent that passed a 194-question customer UAT at 90.2% with zero hallucinations.",
           "Built a payroll chat agent for a competitive evaluation on a ~$1.8M opportunity where a single wrong monetary figure loses; removed the LLM from all arithmetic and formatting, earning the technical win.",
           "Deployed a voice concierge agent end to end in a national retailer's environment for a competitive proof of concept, routing callers to named employees across 1,500+ store numbers and 10K+ associates.",

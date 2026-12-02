@@ -58,7 +58,7 @@
 <main>
 <section>
   <h2>Professional Summary</h2>
-  <p>Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, architected voice and chat AI agents across 30+ enterprise opportunities, including a $1.3M ACV competitive win, and built the harness that runs the team's path from opportunity to production as software. Previously at AWS, shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.</p>
+  <p>Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, architected voice and chat AI agents across 30+ enterprise opportunities, including a $1.3M ACV competitive win. Previously at AWS, shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.</p>
 </section>
 
 <section class="skills">
@@ -77,7 +77,6 @@
   <p class="role"><strong>Forward Deployed Engineer</strong> (previously AI Architect) | New York, NY | Mar 2026 – Present</p>
   <ul>
     <li>Own agentic AI deployments from problem definition through production for US Strategic accounts (15K to 40K contact center agents each), in a ~60-person forward deployed engineering org reporting to the CEO.</li>
-    <li>Built <strong>FDE-Harness</strong>, which runs the team's deployment playbook as software (a <strong>67-tool MCP server</strong>, 14 agent skills, and a gated engine). <strong>Adopted by 7+ engineers</strong>; a customer developer using a shared build estimated that 1 to 2 weeks of work took about an hour.</li>
     <li>Co-led a competitive takeout at a national online university (<strong>$1.3M ACV within a $23M contract</strong>): architected a RAG-grounded virtual agent that passed a <strong>194-question customer UAT at 90.2% with zero hallucinations</strong>, displacing an incumbent bot.</li>
     <li>Built a payroll chat agent for a competitive evaluation on a <strong>~$1.8M opportunity</strong> where a single wrong monetary figure loses; removed the LLM from all arithmetic and formatting so tools return display-ready values, earning the technical win with final decision-makers.</li>
     <li>Deployed a voice concierge agent end to end in a national retailer's environment for a competitive proof of concept, routing callers to named employees across <strong>1,500+ store numbers and 10K+ associates</strong> with phonetic matching that survives speech-to-text errors.</li>
@@ -106,15 +105,6 @@
 
 <section>
   <h2>Technical Projects</h2>
-
-  <h4>FDE-Harness: Agent Deployment Harness (Genesys)</h4>
-  <p class="focus"><strong>Tech Focus:</strong> MCP servers, agent skills, deterministic release gates, regression evaluation, environment promotion</p>
-  <ul>
-    <li>Built the platform layer as a Python FastMCP server covering every integration surface a production agent needs; every write fails closed to an allowlisted environment, and customer production stays read-only until go-live.</li>
-    <li>Designed the release gates so an LLM may advise but <strong>never decides a gate</strong>: golden scenarios replay as real conversations on every build and are judged against criteria the customer signed.</li>
-    <li>Implemented dev-to-prod promotion via a manifest that abstracts environment IDs, replacing manual rebuilds.</li>
-    <li>Validated with blind runs: a fresh coding agent given only the repo took a mission from intake email to a <strong>full traffic ramp</strong> in a test environment across eight runs, and an independent trial surfaced 34 findings tracked as issues.</li>
-  </ul>
 
   <h4>Knowledge Base with Route-Then-Read Retrieval</h4>
   <p class="focus"><strong>Tech Focus:</strong> retrieval architecture, LLM routing, BM25, retrieval evaluation</p>
