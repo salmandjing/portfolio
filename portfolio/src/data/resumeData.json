@@ -58,7 +58,7 @@
         "bullets": [
           "Cut outage triage time by 60% for NextEra Energy with a multi-agent AI system used by 100+ field crews across Florida.",
           "Architected the modernization of a 6M-customer contact center on Bedrock, Lex, and Connect, with an LLM workflow targeting up to 95% containment and ~2M fewer human-agent calls a year.",
-          "Put computer vision defect detection into production across 1,000+ wind turbines, cutting manual inspection work by 40%.",
+          "Operationalized computer vision driven defect detection across 1,000+ wind turbines, reducing manual inspection workload by 40%.",
           "Led the build of a multi-region analytics platform that supported 3× growth in the renewable fleet.",
           "Replaced legacy call systems with Pinpoint/Lambda automation handling 1M+ calls a year at 99.95% availability.",
           "Shaped AWS AgentCore roadmap priorities with feedback from production deployments, and mentored junior SAs on multi-agent and RAG architecture."
@@ -81,7 +81,7 @@
       },
       {
         "name": "LLM & RAG",
-        "description": "RAG Architectures, Retrieval Evaluation, Hybrid Retrieval, Embeddings, Claude"
+        "description": "RAG Architectures, Retrieval Evaluation, Hybrid Retrieval (BM25), Vector Embeddings, Claude"
       },
       {
         "name": "Conversational AI",

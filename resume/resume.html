@@ -66,7 +66,7 @@
 <section class="skills">
   <h2>Skills</h2>
   <p><strong>Agentic AI:</strong> Multi-Agent Systems, Tool Design, MCP, A2A, Guardrails, Agent Evaluation, Regression Testing</p>
-  <p><strong>LLM &amp; RAG:</strong> RAG Architectures, Retrieval Evaluation, Hybrid Retrieval, Embeddings, Claude</p>
+  <p><strong>LLM &amp; RAG:</strong> RAG Architectures, Retrieval Evaluation, Hybrid Retrieval (BM25), Vector Embeddings, Claude</p>
   <p><strong>Conversational AI:</strong> Genesys Cloud (Agentic Virtual Agents, Architect, Data Actions), Amazon Connect, Lex, Voice AI</p>
   <p><strong>AWS:</strong> Lambda, Step Functions, DynamoDB, S3, Bedrock Agents, AgentCore, OpenSearch, Kinesis, Redshift, EKS</p>
   <p><strong>Programming &amp; Tooling:</strong> Python, TypeScript, JavaScript, SQL, Bash, Claude Code, Terraform, CDK, CI/CD</p>
@@ -94,7 +94,7 @@
   <ul>
     <li><strong>Cut outage triage time by 60%</strong> for NextEra Energy with a multi-agent AI system used by 100+ field crews across Florida.</li>
     <li>Architected the modernization of a <strong>6M-customer</strong> contact center on Bedrock, Lex, and Connect, with an LLM workflow <strong>targeting up to 95% containment</strong> and ~2M fewer human-agent calls a year.</li>
-    <li>Put computer vision defect detection into production across <strong>1,000+ wind turbines</strong>, cutting manual inspection work by <strong>40%</strong>.</li>
+    <li>Operationalized computer vision driven defect detection across <strong>1,000+ wind turbines</strong>, reducing manual inspection workload by <strong>40%</strong>.</li>
     <li>Led the build of a multi-region analytics platform that supported <strong>3× growth</strong> in the renewable fleet.</li>
     <li>Replaced legacy call systems with Pinpoint/Lambda automation handling <strong>1M+ calls a year</strong> at 99.95% availability.</li>
     <li>Shaped <strong>AWS AgentCore roadmap priorities</strong> with feedback from production deployments, and mentored junior SAs on multi-agent and RAG architecture.</li>
@@ -115,23 +115,23 @@
   <h2>Technical Projects</h2>
 
   <h4>Personal Knowledge Base and AI Search</h4>
-  <p class="focus"><strong>Tech Focus:</strong> retrieval, LLM routing, evaluation</p>
+  <p class="focus"><strong>Tech Focus:</strong> retrieval architecture, LLM routing, BM25, retrieval evaluation</p>
   <ul>
     <li>Built a knowledge base that Claude maintains from meeting notes, with a keyboard-launcher search that returns cited answers during live customer calls.</li>
     <li>Replaced keyword search with an LLM router that finds the right page on the first result <strong>~96% of the time</strong>.</li>
   </ul>
 
   <h4>Multi-Agent Storm/Outage Response System (AWS)</h4>
-  <p class="focus"><strong>Tech Focus:</strong> multi-agent orchestration, Bedrock Agents, Step Functions, RAG</p>
+  <p class="focus"><strong>Tech Focus:</strong> multi-agent orchestration, Bedrock Agents, AgentCore, Step Functions, RAG, OpenSearch</p>
   <ul>
     <li>Built a multi-agent system on <strong>AWS Bedrock Agents + AgentCore</strong> in which a supervisor agent coordinates triage and routing agents, with Step Functions managing the handoffs.</li>
     <li>Added a <strong>RAG verification layer</strong> that checks routing recommendations against source data to prevent hallucinated escalation paths. Ran in production through the 2024 hurricane season.</li>
   </ul>
 
   <h4>Agentic Contract Analysis Platform (AWS)</h4>
-  <p class="focus"><strong>Tech Focus:</strong> RAG, embeddings, document intelligence</p>
+  <p class="focus"><strong>Tech Focus:</strong> RAG, vector retrieval, OpenSearch k-NN, embeddings, clause extraction, document intelligence</p>
   <ul>
-    <li>Built an agent pipeline that extracts, classifies, and risk-tags clauses across power purchase agreements running 1,000+ pages.</li>
+    <li>Built a hierarchical agent pipeline for extraction, classification, and risk tagging across PPA contract bundles, with <strong>semantic chunking + clause-type classifiers</strong> holding retrieval precision across 1,000+ page documents.</li>
     <li>Cut contract review time from <strong>3–5 days to under an hour</strong> in a pilot with the NextEra legal team.</li>
   </ul>
 </section>
