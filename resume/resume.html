@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Salman Djingueinabaye - Resume</title>
+<style>
+  :root {
+    --color-text: #111;
+    --color-rule: #111;
+    --text-base: 10pt;
+    --text-name: 18pt;
+    --text-heading: 10.5pt;
+    --space-section: 7pt;
+  }
+  @page { size: Letter; margin: 0.5in 0.6in; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: var(--text-base);
+    line-height: 1.3;
+    color: var(--color-text);
+  }
+  h1 {
+    margin: 0;
+    text-align: center;
+    font-size: var(--text-name);
+    letter-spacing: 0.3pt;
+  }
+  .contact { margin: 3pt 0 0; text-align: center; }
+  .contact-links { margin-top: 0; }
+  h2 {
+    margin: var(--space-section) 0 3pt;
+    padding-bottom: 1pt;
+    border-bottom: 1pt solid var(--color-rule);
+    font-size: var(--text-heading);
+    text-transform: uppercase;
+  }
+  h3 { margin: 5pt 0 0; font-size: var(--text-base); text-transform: uppercase; }
+  h4 { margin: 5pt 0 0; font-size: var(--text-base); }
+  p { margin: 0; }
+  .role { margin-top: 1pt; }
+  .focus { font-style: italic; }
+  ul { margin: 2pt 0 0; padding-left: 14pt; }
+  li { margin: 0 0 1.5pt; }
+  .skills p { margin-bottom: 1pt; }
+  h3, h4, .role { break-after: avoid; }
+  li { break-inside: avoid; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SALMAN DJINGUEINABAYE</h1>
+  <p class="contact">New York, NY | salmandjing@gmail.com | 402-601-7195</p>
+  <p class="contact contact-links">linkedin.com/in/djsalman | github.com/salmandjing | djsalman.dev</p>
+</header>
+
+<main>
+<section>
+  <h2>Professional Summary</h2>
+  <p>Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, architected voice and chat AI agents across 30+ enterprise opportunities, including a $1.3M ACV competitive win, and built the harness that runs the team's path from opportunity to production as software. Previously at AWS, shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.</p>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <p><strong>Agentic AI:</strong> Multi-Agent Systems, Tool Design, MCP, A2A, Guardrails, Agent Evaluation, Regression Testing</p>
+  <p><strong>LLM &amp; RAG:</strong> RAG Architectures, Retrieval Evaluation, Hybrid Retrieval (BM25 + LLM Routing), Embeddings, Claude</p>
+  <p><strong>Conversational AI:</strong> Genesys Cloud (Agentic Virtual Agents, Architect, Data Actions), Amazon Connect, Lex, Voice AI</p>
+  <p><strong>AWS:</strong> Lambda, Step Functions, DynamoDB, S3, Bedrock Agents, AgentCore, OpenSearch, Kinesis, Redshift, EKS</p>
+  <p><strong>Programming &amp; Tooling:</strong> Python, TypeScript, JavaScript, SQL, Bash, Claude Code, FastMCP, Terraform, CDK, CI/CD</p>
+</section>
+
+<section>
+  <h2>Professional Experience</h2>
+
+  <h3>Genesys</h3>
+  <p class="role"><strong>Forward Deployed Engineer, AI Mission Control</strong> (previously AI Architect) | New York, NY | Mar 2026 – Present</p>
+  <ul>
+    <li>Own agentic AI deployments from problem definition through production for US Strategic accounts (15K to 40K contact center agents each) in <strong>AI Mission Control</strong>, the ~60-person engineering org reporting to the CEO.</li>
+    <li>Built <strong>FDE-Harness</strong>, which runs the team's deployment playbook as software (a <strong>67-tool MCP server</strong>, 14 agent skills, and a gated engine). <strong>Adopted by 7+ engineers</strong>; a customer developer using a shared build estimated that 1 to 2 weeks of work took about an hour.</li>
+    <li>Co-led a competitive takeout at a national online university (<strong>$1.3M ACV within a $23M contract</strong>): architected a RAG-grounded virtual agent that passed a <strong>194-question customer UAT at 90.2% with zero hallucinations</strong>, displacing an incumbent bot.</li>
+    <li>Built a payroll chat agent for a competitive evaluation on a <strong>~$1.8M opportunity</strong> where a single wrong monetary figure loses; removed the LLM from all arithmetic and formatting so tools return display-ready values, earning the technical win with final decision-makers.</li>
+    <li>Deployed a voice concierge agent end to end in a national retailer's environment for a competitive proof of concept, routing callers to named employees across <strong>1,500+ store numbers and 10K+ associates</strong> with phonetic matching that survives speech-to-text errors.</li>
+    <li>Facilitated hands-on agent-building labs with customers, including the ~30-session lab program at the company's flagship customer conference (<strong>29 of 30 rated 5/5</strong>) and on-site workshops for strategic accounts.</li>
+    <li>Delivered enablement on MCP, A2A, and agent design to internal sales engineering, customers, and partners (including a 2-hour session for ~15 partner engineers); authored <strong>13 reusable agent design patterns</strong> (tool decomposition, UAT with canary ramp, MCP vs A2A).</li>
+  </ul>
+
+  <h3>Amazon Web Services (AWS)</h3>
+  <p class="role"><strong>Solutions Architect II – Energy</strong> | Miami, FL | Jul 2021 – Mar 2026</p>
+  <ul>
+    <li><strong>Reduced outage triage time by 60% through deployment of an AI-driven multi-agent system</strong> for NextEra Energy, used by 100+ field crews across Florida.</li>
+    <li>Architected modernization of a <strong>6M-customer</strong> contact center using Bedrock, Lex, and Connect; designed LLM workflow <strong>targeting up to 95% containment</strong> and ~2M fewer human-agent calls annually.</li>
+    <li>Operationalized computer vision driven defect detection across <strong>1,000+ wind turbines</strong>, reducing manual inspection workload by <strong>40%</strong>.</li>
+    <li>Led implementation of a multi-region renewable analytics platform supporting <strong>3× fleet growth</strong>.</li>
+    <li>Delivered Pinpoint/Lambda automation processing <strong>1M+ annual calls</strong> at <strong>99.95% availability</strong>, replacing legacy systems.</li>
+    <li>Drove <strong>AWS AgentCore roadmap priorities</strong> through structured customer feedback and production edge-case documentation; mentored junior SAs on multi-agent architecture and RAG patterns.</li>
+  </ul>
+
+  <h3>Holland Computing Center</h3>
+  <p class="role"><strong>High Performance Computing Engineer</strong> | Lincoln, NE | Jan 2019 – Jul 2021</p>
+  <ul>
+    <li>Operated a 500+ node HPC cluster supporting computational physics and distributed systems workloads; improved throughput by <strong>30%</strong>.</li>
+    <li>Automated provisioning and patching across Linux nodes using Python and Bash; optimized distributed simulation pipelines and parallel scheduling for research teams.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Technical Projects</h2>
+
+  <h4>FDE-Harness: Agent Deployment Harness (Genesys)</h4>
+  <p class="focus"><strong>Tech Focus:</strong> MCP servers, agent skills, deterministic release gates, regression evaluation, environment promotion</p>
+  <ul>
+    <li>Built the platform layer as a Python FastMCP server covering every integration surface a production agent needs; every write fails closed to an allowlisted environment, and customer production stays read-only until go-live.</li>
+    <li>Designed the release gates so an LLM may advise but <strong>never decides a gate</strong>: golden scenarios replay as real conversations on every build and are judged against criteria the customer signed.</li>
+    <li>Implemented dev-to-prod promotion via a manifest that abstracts environment IDs, replacing manual rebuilds.</li>
+    <li>Validated with blind runs: a fresh coding agent given only the repo took a mission from intake email to a <strong>full traffic ramp</strong> in a test environment across eight runs, and an independent trial surfaced 34 findings tracked as issues.</li>
+  </ul>
+
+  <h4>Knowledge Base with Route-Then-Read Retrieval</h4>
+  <p class="focus"><strong>Tech Focus:</strong> retrieval architecture, LLM routing, BM25, retrieval evaluation</p>
+  <ul>
+    <li>Built a working knowledge base synthesized by Claude from meeting notes, with an on-keyboard search extension that returns cited answers during live customer calls.</li>
+    <li>Replaced BM25-only retrieval with an LLM router over a page catalog plus a BM25 hedge, reaching <strong>96.5% recall@1 and 100% union recall</strong> on a 68-question evaluation set while still abstaining on nonsense queries.</li>
+      </ul>
+
+  <h4>Multi-Agent Storm/Outage Response System (AWS)</h4>
+  <p class="focus"><strong>Tech Focus:</strong> multi-agent orchestration, event state machines, RAG verification, failure-mode design</p>
+  <ul>
+    <li>Built a multi-agent orchestration layer using <strong>AWS Bedrock Agents + AgentCore</strong> with hierarchical coordination (Supervisor → Triage → Routing) and a <strong>Step Functions</strong> event state machine for async workflows and agent handoffs.</li>
+    <li>Designed a <strong>RAG verification layer</strong> on OpenSearch vector embeddings to validate routing recommendations and prevent hallucinated escalation paths, with fallback logic (confidence thresholds, recursion guards) for storm conditions; ran in production through the 2024 hurricane season.</li>
+  </ul>
+
+  <h4>Agentic Contract Analysis Platform (AWS)</h4>
+  <p class="focus"><strong>Tech Focus:</strong> retrieval architectures, embedding indexing, clause extraction, cross-document reasoning</p>
+  <ul>
+    <li>Built a hierarchical agent pipeline for extraction, classification, and risk tagging across PPA contract bundles, with <strong>semantic chunking + clause-type classifiers</strong> holding retrieval precision across 1,000+ page documents.</li>
+    <li>Reduced PPA review time from <strong>3–5 days to under 1 hour</strong> in pilot evaluation with the NextEra legal team.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education &amp; Certifications</h2>
+  <p><strong>University of Nebraska–Lincoln</strong>, B.S. Computer Science &amp; Mathematics</p>
+  <p><strong>Certifications:</strong> AWS Solutions Architect Professional, AWS Machine Learning Specialty, AWS Security Specialty, AWS Developer Associate</p>
+</section>
+
+<section>
+  <h2>Volunteering, Languages &amp; Interests</h2>
+  <p><strong>Volunteering:</strong> Debate Coach &amp; Mentor, Lincoln Public Schools (2018–2021); STEM Tutor, Lighthouse After School Program</p>
+  <p><strong>Languages:</strong> English (Native), French (Native), Spanish (Limited), Ngambay (Limited)</p>
+  <p><strong>Interests:</strong> Brazilian Jiu-Jitsu, Soccer, Muay Thai, Wakeboarding</p>
+</section>
+</main>
+</body>
+</html>

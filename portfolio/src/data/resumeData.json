@@ -1,20 +1,20 @@
 {
   "main": {
     "name": "Salman Djingueinabaye",
-    "occupation": "Sr Solutions Architect at Amazon Web Services",
-    "description": "Specializing in multi-agent systems and enterprise AI applications for Fortune 200 enterprises.",
+    "occupation": "Forward Deployed Engineer, AI Mission Control at Genesys",
+    "description": "Taking agentic AI from prototype to production in Fortune 500 contact centers.",
     "image": "profilepic.jpg",
-    "bio": "Solutions Architect specializing in rapid prototyping and production deployment of multi-agent systems and enterprise AI applications for Fortune 200 enterprises. Built outage-response, contract-intelligence, and predictive-maintenance platforms that reduced operational cycles from days to hours and scaled from prototype to production. Deep expertise in Bedrock Agents, RAG architectures, and Computer Vision with a track record of shipping real, production-grade AI systems.",
+    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a $1.3M ACV competitive win, and built the harness that runs the team's path from opportunity to production as software. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.",
     "email": "salmandjing@gmail.com",
     "phone": "402-601-7195",
     "address": {
       "street": "",
-      "city": "Miami",
-      "state": "FL",
+      "city": "New York",
+      "state": "NY",
       "zip": ""
     },
-    "website": "https://salmannako.com",
-    "resumedownload": "https://drive.google.com/file/d/1XeM85lIT-60-Du_jgcwshPji93Jrcd8Q/view?usp=sharing",
+    "website": "https://djsalman.dev",
+    "resumedownload": "/Salman_Djingueinabaye_Resume.pdf",
     "social": [
       {
         "name": "linkedin",
@@ -39,9 +39,23 @@
     ],
     "work": [
       {
+        "company": "Genesys",
+        "title": "Forward Deployed Engineer, AI Mission Control (previously AI Architect)",
+        "years": "Mar 2026 - Present",
+        "bullets": [
+          "Own agentic AI deployments from problem definition through production for US Strategic accounts (15K to 40K contact center agents each) in AI Mission Control, the ~60-person engineering org reporting to the CEO.",
+          "Built FDE-Harness, which runs the team's deployment playbook as software (a 67-tool MCP server, 14 agent skills, and a gated engine). Adopted by 7+ engineers; a customer developer using a shared build estimated that 1 to 2 weeks of work took about an hour.",
+          "Co-led a competitive takeout at a national online university ($1.3M ACV within a $23M contract): architected a RAG-grounded virtual agent that passed a 194-question customer UAT at 90.2% with zero hallucinations.",
+          "Built a payroll chat agent for a competitive evaluation on a ~$1.8M opportunity where a single wrong monetary figure loses; removed the LLM from all arithmetic and formatting, earning the technical win.",
+          "Deployed a voice concierge agent end to end in a national retailer's environment for a competitive proof of concept, routing callers to named employees across 1,500+ store numbers and 10K+ associates.",
+          "Facilitated hands-on agent-building labs with customers, including the ~30-session lab program at the company's flagship customer conference (29 of 30 rated 5/5).",
+          "Delivered enablement on MCP, A2A, and agent design to internal sales engineering, customers, and partners (including a 2-hour session for ~15 partner engineers); authored 13 reusable agent design patterns."
+        ]
+      },
+      {
         "company": "Amazon Web Services (AWS)",
-        "title": "Solutions Architect - Energy",
-        "years": "Jul 2021 - Present",
+        "title": "Solutions Architect II - Energy",
+        "years": "Jul 2021 - Mar 2026",
         "bullets": [
           "Reduced outage triage time by 60% through deployment of an AI-driven multi-agent system for NextEra Energy, used by 100+ field crews across Florida.",
           "Architected modernization of 6M-customer contact center using Bedrock, Lex, and Connect; designed LLM workflow targeting up to 95% containment and ~2M fewer human-agent calls annually.",
@@ -65,24 +79,24 @@
     ],
     "skills": [
       {
-        "name": "AI & ML",
-        "description": "Generative AI, Multi-Agent Systems, RAG, Bedrock Agents, Computer Vision, Embeddings"
+        "name": "Agentic AI",
+        "description": "Multi-Agent Systems, Tool Design, MCP, A2A, Guardrails, Agent Evaluation, Regression Testing"
+      },
+      {
+        "name": "LLM & RAG",
+        "description": "RAG Architectures, Retrieval Evaluation, Hybrid Retrieval (BM25 + LLM Routing), Embeddings, Claude"
+      },
+      {
+        "name": "Conversational AI",
+        "description": "Genesys Cloud (Agentic Virtual Agents, Architect, Data Actions), Amazon Connect, Lex, Voice AI"
       },
       {
         "name": "AWS",
-        "description": "Lambda, Step Functions, DynamoDB, S3, Redshift, Kinesis, Pinpoint, Connect, Lex, EKS"
+        "description": "Lambda, Step Functions, DynamoDB, S3, Bedrock Agents, AgentCore, OpenSearch, Kinesis, Redshift, EKS"
       },
       {
-        "name": "Data Engineering",
-        "description": "ETL/ELT, Streaming Ingestion, Data Modeling, Large-Scale Analytics"
-      },
-      {
-        "name": "Programming",
-        "description": "Python, SQL, JavaScript, Bash"
-      },
-      {
-        "name": "DevOps",
-        "description": "Terraform, CDK, CI/CD, Observability"
+        "name": "Programming & Tooling",
+        "description": "Python, TypeScript, JavaScript, SQL, Bash, Claude Code, FastMCP, Terraform, CDK, CI/CD"
       }
     ],
     "certifications": [
