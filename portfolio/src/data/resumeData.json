@@ -4,7 +4,7 @@
     "occupation": "Forward Deployed Engineer at Genesys",
     "description": "Taking agentic AI from prototype to production in Fortune 500 contact centers.",
     "image": "profilepic.jpg",
-    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a competitive takeout whose agent passed a 194-question customer UAT with zero hallucinations. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.",
+    "bio": "Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, I have architected voice and chat AI agents across 30+ enterprise opportunities, including a competitive takeout of an incumbent AI vendor. Previously at AWS, I shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.",
     "email": "salmandjing@gmail.com",
     "phone": "402-601-7195",
     "address": {
@@ -43,12 +43,12 @@
         "title": "Forward Deployed Engineer (previously AI Architect)",
         "years": "Mar 2026 - Present",
         "bullets": [
-          "Own agentic AI deployments from problem definition through production for US Strategic accounts (15K to 40K contact center agents each), in a ~60-person forward deployed engineering org reporting to the CEO.",
-          "Co-led a competitive takeout at a national online university ($1.3M ACV within a $23M contract): architected a RAG-grounded virtual agent that passed a 194-question customer UAT at 90.2% with zero hallucinations.",
-          "Built a payroll chat agent for a competitive evaluation on a ~$1.8M opportunity where a single wrong monetary figure loses; removed the LLM from all arithmetic and formatting, earning the technical win.",
-          "Deployed a voice concierge agent end to end in a national retailer's environment for a competitive proof of concept, routing callers to named employees across 1,500+ store numbers and 10K+ associates.",
-          "Facilitated hands-on agent-building labs with customers, including the ~30-session lab program at the company's flagship customer conference (29 of 30 rated 5/5).",
-          "Delivered enablement on MCP, A2A, and agent design to internal sales engineering, customers, and partners (including a 2-hour session for ~15 partner engineers); authored 13 reusable agent design patterns."
+          "Own agentic AI deployments from discovery through production for Genesys's largest US accounts (contact centers of 15K to 40K agents).",
+          "Co-led a competitive takeout at a national online university ($1.3M ACV within a $23M contract): built a RAG-grounded virtual agent that replaced the incumbent bot after passing customer acceptance testing with zero hallucinations.",
+          "Won the technical evaluation on a ~$1.8M payroll opportunity with a chat agent that explains payslip changes to employees, keeping the LLM out of all arithmetic so every figure it quotes is exact.",
+          "Built and deployed a voice concierge for a national retailer's proof of concept that routes callers to the right employee by name across 1,500+ store lines and 10K+ associates.",
+          "Co-facilitated hands-on agent-building labs for customers, including ~30 sessions at Genesys's flagship customer conference that earned near-perfect ratings.",
+          "Taught MCP, A2A, and agent design to sales engineers, partners, and customers, and wrote a set of reusable agent design patterns from field deployments."
         ]
       },
       {
@@ -83,7 +83,7 @@
       },
       {
         "name": "LLM & RAG",
-        "description": "RAG Architectures, Retrieval Evaluation, Hybrid Retrieval (BM25 + LLM Routing), Embeddings, Claude"
+        "description": "RAG Architectures, Retrieval Evaluation, Hybrid Retrieval, Embeddings, Claude"
       },
       {
         "name": "Conversational AI",

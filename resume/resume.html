@@ -46,6 +46,7 @@
   .skills p { margin-bottom: 1pt; }
   h3, h4, .role { break-after: avoid; }
   li { break-inside: avoid; }
+  .nb { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -58,13 +59,13 @@
 <main>
 <section>
   <h2>Professional Summary</h2>
-  <p>Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, architected voice and chat AI agents across 30+ enterprise opportunities, including a competitive takeout whose agent passed a 194-question customer UAT with zero hallucinations. Previously at AWS, shipped multi-agent, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.</p>
+  <p>Forward Deployed Engineer with 5+ years architecting enterprise AI and cloud systems, now taking agentic AI from prototype to production in Fortune 500 contact centers. At Genesys, architected voice and chat AI agents across 30+ enterprise opportunities, including a competitive takeout of an incumbent AI vendor. Previously at AWS, shipped <span class="nb">multi-agent</span>, RAG, and computer vision systems for Fortune 200 energy customers that cut operational cycles from days to hours.</p>
 </section>
 
 <section class="skills">
   <h2>Skills</h2>
   <p><strong>Agentic AI:</strong> Multi-Agent Systems, Tool Design, MCP, A2A, Guardrails, Agent Evaluation, Regression Testing</p>
-  <p><strong>LLM &amp; RAG:</strong> RAG Architectures, Retrieval Evaluation, Hybrid Retrieval (BM25 + LLM Routing), Embeddings, Claude</p>
+  <p><strong>LLM &amp; RAG:</strong> RAG Architectures, Retrieval Evaluation, Hybrid Retrieval, Embeddings, Claude</p>
   <p><strong>Conversational AI:</strong> Genesys Cloud (Agentic Virtual Agents, Architect, Data Actions), Amazon Connect, Lex, Voice AI</p>
   <p><strong>AWS:</strong> Lambda, Step Functions, DynamoDB, S3, Bedrock Agents, AgentCore, OpenSearch, Kinesis, Redshift, EKS</p>
   <p><strong>Programming &amp; Tooling:</strong> Python, TypeScript, JavaScript, SQL, Bash, Claude Code, FastMCP, Terraform, CDK, CI/CD</p>
@@ -76,12 +77,12 @@
   <h3>Genesys</h3>
   <p class="role"><strong>Forward Deployed Engineer</strong> (previously AI Architect) | New York, NY | Mar 2026 – Present</p>
   <ul>
-    <li>Own agentic AI deployments from problem definition through production for US Strategic accounts (15K to 40K contact center agents each), in a ~60-person forward deployed engineering org reporting to the CEO.</li>
-    <li>Co-led a competitive takeout at a national online university (<strong>$1.3M ACV within a $23M contract</strong>): architected a RAG-grounded virtual agent that passed a <strong>194-question customer UAT at 90.2% with zero hallucinations</strong>, displacing an incumbent bot.</li>
-    <li>Built a payroll chat agent for a competitive evaluation on a <strong>~$1.8M opportunity</strong> where a single wrong monetary figure loses; removed the LLM from all arithmetic and formatting so tools return display-ready values, earning the technical win with final decision-makers.</li>
-    <li>Deployed a voice concierge agent end to end in a national retailer's environment for a competitive proof of concept, routing callers to named employees across <strong>1,500+ store numbers and 10K+ associates</strong> with phonetic matching that survives speech-to-text errors.</li>
-    <li>Facilitated hands-on agent-building labs with customers, including the ~30-session lab program at the company's flagship customer conference (<strong>29 of 30 rated 5/5</strong>) and on-site workshops for strategic accounts.</li>
-    <li>Delivered enablement on MCP, A2A, and agent design to internal sales engineering, customers, and partners (including a 2-hour session for ~15 partner engineers); authored <strong>13 reusable agent design patterns</strong> (tool decomposition, UAT with canary ramp, MCP vs A2A).</li>
+    <li>Own agentic AI deployments from discovery through production for Genesys's largest US accounts (contact centers of 15K to 40K agents).</li>
+    <li>Co-led a competitive takeout at a national online university (<strong>$1.3M ACV within a $23M contract</strong>): built a <span class="nb">RAG-grounded</span> virtual agent that replaced the incumbent bot after passing customer acceptance testing with <strong>zero hallucinations</strong>.</li>
+    <li>Won the technical evaluation on a <strong>~$1.8M</strong> payroll opportunity with a chat agent that explains payslip changes to employees, keeping the LLM out of all arithmetic so every figure it quotes is exact.</li>
+    <li>Built and deployed a voice concierge for a national retailer's proof of concept that routes callers to the right employee by name across <strong>1,500+ store lines and 10K+ associates</strong>.</li>
+    <li>Co-facilitated hands-on agent-building labs for customers, including ~30 sessions at Genesys's flagship customer conference that earned near-perfect ratings.</li>
+    <li>Taught MCP, A2A, and agent design to sales engineers, partners, and customers, and wrote a set of reusable agent design patterns from field deployments.</li>
   </ul>
 
   <h3>Amazon Web Services (AWS)</h3>
@@ -106,12 +107,12 @@
 <section>
   <h2>Technical Projects</h2>
 
-  <h4>Knowledge Base with Route-Then-Read Retrieval</h4>
-  <p class="focus"><strong>Tech Focus:</strong> retrieval architecture, LLM routing, BM25, retrieval evaluation</p>
+  <h4>Personal Knowledge Base and AI Search</h4>
+  <p class="focus"><strong>Tech Focus:</strong> retrieval architecture, LLM routing, retrieval evaluation</p>
   <ul>
-    <li>Built a working knowledge base synthesized by Claude from meeting notes, with an on-keyboard search extension that returns cited answers during live customer calls.</li>
-    <li>Replaced BM25-only retrieval with an LLM router over a page catalog plus a BM25 hedge, reaching <strong>96.5% recall@1 and 100% union recall</strong> on a 68-question evaluation set while still abstaining on nonsense queries.</li>
-      </ul>
+    <li>Built a knowledge base that Claude maintains from meeting notes, with a keyboard-launcher search that returns cited answers during live customer calls.</li>
+    <li>Replaced keyword-only search with an LLM router over a page catalog, which now finds the right page on the first result <strong>~96% of the time</strong> in evaluation.</li>
+  </ul>
 
   <h4>Multi-Agent Storm/Outage Response System (AWS)</h4>
   <p class="focus"><strong>Tech Focus:</strong> multi-agent orchestration, event state machines, RAG verification, failure-mode design</p>
