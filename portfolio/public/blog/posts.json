@@ -6,6 +6,7 @@
     "description": "Part 1 of a series on RAG system design. \"Our AI is dumb\" isn't something you can act on. Why RAG design is worth understanding, the two problems it solves, and the discovery questions to ask before you architect anything.",
     "tags": ["RAG", "System Design", "AI Architecture"],
     "readingTime": 4,
+    "heroImage": "/blog/images/rag-part-1.jpg",
     "file": "rag-part-1-discovery.md"
   },
   {
@@ -15,6 +16,7 @@
     "description": "Everything that happens before a user asks a question, and where most RAG systems silently fail: data sources, permissions, ingestion, document processing, and how to chunk.",
     "tags": ["RAG", "System Design", "Chunking"],
     "readingTime": 7,
+    "heroImage": "/blog/images/rag-part-2.jpg",
     "file": "rag-part-2-ingestion-to-chunking.md"
   },
   {
@@ -24,6 +26,7 @@
     "description": "How chunks become searchable. Choosing an embedding model, why long documents get silently truncated, how vector search stays fast, and how to keep the store fresh when documents change.",
     "tags": ["RAG", "System Design", "Embeddings"],
     "readingTime": 6,
+    "heroImage": "/blog/images/rag-part-3.jpg",
     "file": "rag-part-3-embeddings-and-vector-stores.md"
   },
   {
@@ -33,6 +36,7 @@
     "description": "You're not shopping for a model. You're designing a topology. How cost, latency and capability trade off differently at every node, the traps architects skip, and why you should start with one model.",
     "tags": ["Model Selection", "Multi-Agent", "System Design"],
     "readingTime": 8,
+    "heroImage": "/blog/images/model-selection.jpg",
     "file": "model-selection-for-multi-agent-systems.md"
   },
   {
@@ -42,6 +46,7 @@
     "description": "A demo works when someone is watching. A production system works when nobody is. A framework for evaluating RAG pipelines and agents: golden datasets, LLM judges, regression detection, distribution monitoring, and what it all costs.",
     "tags": ["Evaluation", "Agents", "System Design"],
     "readingTime": 17,
+    "heroImage": "/blog/images/evaluation.jpg",
     "file": "evaluating-generative-ai-systems.md"
   },
   {

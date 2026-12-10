@@ -164,6 +164,11 @@
 }
 
 .blog-post-header {
+  /* Undo the home page's full-screen `header` hero styles, which also match this element */
+  min-height: 0;
+  display: block;
+  padding: 0;
+  background: none;
   margin-bottom: 40px;
 }
 
