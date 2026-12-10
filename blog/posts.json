@@ -1,5 +1,50 @@
 [
   {
+    "slug": "rag-part-1-discovery",
+    "title": "RAG for People Who Buy It, or Get Blamed for It",
+    "date": "2026-12-09",
+    "description": "Part 1 of a series on RAG system design. \"Our AI is dumb\" isn't something you can act on. Why RAG design is worth understanding, the two problems it solves, and the discovery questions to ask before you architect anything.",
+    "tags": ["RAG", "System Design", "AI Architecture"],
+    "readingTime": 4,
+    "file": "rag-part-1-discovery.md"
+  },
+  {
+    "slug": "rag-part-2-ingestion-to-chunking",
+    "title": "RAG, Part 2: The Offline Pipeline, from Ingestion to Chunking",
+    "date": "2026-12-09",
+    "description": "Everything that happens before a user asks a question, and where most RAG systems silently fail: data sources, permissions, ingestion, document processing, and how to chunk.",
+    "tags": ["RAG", "System Design", "Chunking"],
+    "readingTime": 7,
+    "file": "rag-part-2-ingestion-to-chunking.md"
+  },
+  {
+    "slug": "rag-part-3-embeddings-and-vector-stores",
+    "title": "RAG, Part 3: Embeddings and Vector Stores",
+    "date": "2026-12-09",
+    "description": "How chunks become searchable. Choosing an embedding model, why long documents get silently truncated, how vector search stays fast, and how to keep the store fresh when documents change.",
+    "tags": ["RAG", "System Design", "Embeddings"],
+    "readingTime": 6,
+    "file": "rag-part-3-embeddings-and-vector-stores.md"
+  },
+  {
+    "slug": "model-selection-for-multi-agent-systems",
+    "title": "Model Selection for Multi-Agent Systems",
+    "date": "2026-12-09",
+    "description": "You're not shopping for a model. You're designing a topology. How cost, latency and capability trade off differently at every node, the traps architects skip, and why you should start with one model.",
+    "tags": ["Model Selection", "Multi-Agent", "System Design"],
+    "readingTime": 8,
+    "file": "model-selection-for-multi-agent-systems.md"
+  },
+  {
+    "slug": "evaluating-generative-ai-systems",
+    "title": "Evaluating Generative AI Systems: How to Know If It's Working, and When It Isn't",
+    "date": "2026-12-09",
+    "description": "A demo works when someone is watching. A production system works when nobody is. A framework for evaluating RAG pipelines and agents: golden datasets, LLM judges, regression detection, distribution monitoring, and what it all costs.",
+    "tags": ["Evaluation", "Agents", "System Design"],
+    "readingTime": 17,
+    "file": "evaluating-generative-ai-systems.md"
+  },
+  {
     "slug": "i-made-claude-and-grok-debate-ai-safety",
     "title": "I Made Claude and Grok Debate AI Safety. Here's What Happened.",
     "date": "2025-04-07",
