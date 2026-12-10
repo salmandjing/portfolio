@@ -91,7 +91,7 @@ function BlogPost({ darkMode, toggleDarkMode }) {
         </Link>
         <header className="blog-post-header">
           <div className="blog-post-meta">
-            <time>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+            <time>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>
             <span className="blog-post-reading-time">{post.readingTime} min read</span>
           </div>
           <h1>{post.title}</h1>
@@ -129,6 +129,13 @@ function BlogPost({ darkMode, toggleDarkMode }) {
                     {children}
                   </code>
                 );
+              },
+              a({ href, children }) {
+                // Links between posts stay inside the app instead of reloading the page
+                if (href && href.startsWith('/')) {
+                  return <Link to={href}>{children}</Link>;
+                }
+                return <a href={href}>{children}</a>;
               },
               img({ src, alt }) {
                 return (

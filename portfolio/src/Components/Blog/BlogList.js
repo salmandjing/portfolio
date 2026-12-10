@@ -39,7 +39,7 @@ function BlogList({ darkMode, toggleDarkMode }) {
               )}
               <div className="blog-card-content">
                 <div className="blog-card-meta">
-                  <time>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+                  <time>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>
                   <span className="blog-card-reading-time">{post.readingTime} min read</span>
                 </div>
                 <h2>{post.title}</h2>
